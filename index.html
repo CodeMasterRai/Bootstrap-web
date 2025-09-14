@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #ffffff
+        }
+
+        .carousel-item>img {
+            height: 400px;
+        }
+
+        .card {
+            margin: 5px;
+            margin-bottom: 20px;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        img {
+            height: 300px;
+        }
+
+        .active {
+            color: blue !important;
+        }
+
+        .nav-link {
+            color: white;
+        }
+
+        h1,
+        h2 {
+            color: #333333
+        }
+
+        .btn {
+            color: #E52E2E;
+            background-color: yellow;
+            border: 1px dashed #333333;
+        }
+        footer{
+             background-color: #333333;
+             color: white;
+             text-align: center;
+             padding: 10px ;
+             bottom: 0;
+             width: 100%;
+             margin-top: 20px;
+    
+}  
+
+    </style>
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark">
+        <div class="container-fluid">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                <ul class="navbar-nav ml-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./product.html">Product</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link" href="./order.html">Order</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link" href="./Contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Slider -->
+    <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Good_Food_Display_-_NCI_Visuals_Online.jpg"
+                    class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+                <img src="https://thumbs.dreamstime.com/b/unhealthy-fast-food-delivery-menu-featuring-assorted-burgers-cheeseburgers-nuggets-french-fries-soda-high-calorie-low-356045884.jpg"
+                    class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+                <img src="https://www.shutterstock.com/image-photo/various-fast-food-background-burgers-600w-2613495945.jpg"
+                    class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=481&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100" alt="">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- welcome -->
+    <div class="container">
+        <div class="row">
+            <div class="col col-lg-12 col-md-12 col-sm-12 col-12"
+                style="border: 1px solid #333333 ;margin: 10px;border-radius: 10px; background-color:yellow;">
+                <h1>Welcome to [Mr's Fries]!
+
+                    We're so glad you're here. Get ready to explore a world of delicious flavors and your favorite fast
+                    food cravings.
+                    Whether you're in the mood for a classic burger, some crispy fries, or something new, we've got you
+                    covered..</h1>
+                <h2>[Mr's Fries]: Your fast-food cravings, just a click away!
+
+                    Ready to find your next delicious meal? Dive in and discover a world of flavors!</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- cards -->
+    <div class="container">
+        <div class="row">
+            <div class="col col-lg-12 col-md-12 col-sm-12 col-12"
+                style="border: 1px solid #333333 ;margin: 10px;border-radius: 10px; background-color:yellow">
+
+                <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center ">
+                    <h2>Our Delicious Food.</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <img src="https://septemberfarmcheese.b-cdn.net/wp-content/uploads/Blogs/Homemade-Pizza/homemade-pizza-monterey-jack-cheese.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">PIZZA</h5>
+                        <p class="card-text">Every slice tells a delicious story.</p>
+                        <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center">
+                            <a href="./order.html" class="btn btn-primary ">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=465&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">BURGER</h5>
+                        <p class="card-text">Big, juicy, and packed with flavor.</p>
+                        <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center">
+                            <a href="./order.html" class="btn btn-primary ">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">FRIES</h5>
+                        <p class="card-text">Crispy on the outside, fluffy on the inside.</p>
+                        <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center">
+                            <a href="./order.html" class="btn btn-primary ">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <img src="https://plus.unsplash.com/premium_photo-1695297516676-04a259917c03?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">SAMOSA</h5>
+                        <p class="card-text">Packed with flavor, folded with care.</p>
+                        <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center">
+                            <a href="./order.html" class="btn btn-primary ">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <img src="https://plus.unsplash.com/premium_photo-1679862070431-58d941905bfc?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">CHICKEN ROLL</h5>
+                        <p class="card-text">Juicy chicken, fresh veggies, all in one roll.</p>
+                        <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center">
+                            <a href="./order.html" class="btn btn-primary ">Order Now!</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+             <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?q=80&w=410&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">BOILED EGG</h5>
+                        <p class="card-text">Juicy chicken, fresh veggies, all in one roll.</p>
+                        <div class="col col-lg-12 col-md-12 col-sm-12 col-12 text-center">
+                            <a href="./order.html" class="btn btn-primary ">Order Now!</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+             </div>
+                
+<footer>
+    <p>&copy; My Food Website | Developed by Rahul Rai</p>
+</footer>
+               
+     
+
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
